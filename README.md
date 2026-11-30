@@ -1,22 +1,73 @@
-<h1 align="center">Hi 👋, I'm Saad Ahmed</h1>
-<h3 align="center">A passionate fullstack developer from Egypt</h3>
+# Hi, I'm Saad Ahmed
 
-- 🔭 I’m currently working on [ecommerce microservices](https://github.com/saadpy111/Ecommerce)
+### Backend .NET Developer | AI & RAG Engineering
 
-- 🌱 I’m currently learning **Microservices , Domain-Driven Design (DDD) , grpc**
+I build backend applications with **C# and ASP.NET Core**, and I am expanding my work into **AI engineering**, especially Retrieval-Augmented Generation (RAG) systems built with Python. I enjoy designing maintainable APIs, exploring modular and distributed architectures, and learning how to deploy and observe applications.
 
-- 💬 Ask me about **Angular , Asp.NetCore**
+My portfolio reflects practical project work and continuous hands-on learning—not claims of expert-level proficiency.
 
-- 📫 How to reach me **saadahmadpy@gmail.com**
+- **Backend:** ASP.NET Core, REST APIs, Entity Framework Core, SQL Server, modular monoliths, and microservices.
+- **AI & RAG:** Python, FastAPI, document processing, embeddings, Qdrant, MongoDB, and retrieval workflows.
+- **Infrastructure:** Docker, Docker Compose, GitHub Actions, CI/CD, monitoring, and hands-on Azure practice.
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1e6c4YQ7NETplJjs50qSpA7ljXYMRJce7/view?usp=drive_link](https://drive.google.com/file/d/1e6c4YQ7NETplJjs50qSpA7ljXYMRJce7/view?usp=drive_link)
+## Featured Projects
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/linkedin.com/in/saad-ahmed-216bbb268" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/saad-ahmed-216bbb268" height="30" width="40" /></a>
-</p>
+### AI Engineering
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+**[Mini-RAG](https://github.com/labpy11/RAG_App)** · *Organization project — labpy11*
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=saadpy111&show_icons=true&locale=en&layout=compact" alt="saadpy111" /></p>
+A project-scoped Retrieval-Augmented Generation backend built with FastAPI. It processes documents, stores application data in MongoDB, indexes embeddings in Qdrant, and retrieves project-scoped context for Arabic and English question answering. The repository also includes a Docker Compose deployment with Nginx, Prometheus, Grafana, and Alertmanager.
+
+### Backend Engineering
+
+**[ERPSystem](https://github.com/saadpy111/ERPSystem)**
+
+A modular monolith ERP backend built with ASP.NET Core 9. The solution composes business modules for accounting, HR, identity and tenant management, inventory, procurement, reporting, subscriptions, and website/storefront capabilities into a single API host.
+
+**[Ecommerce](https://github.com/saadpy111/Ecommerce)**
+
+An ASP.NET Core 9 microservices learning project with Basket, Catalog, Discount, and Order services. It explores synchronous gRPC communication, asynchronous integration events with MassTransit and RabbitMQ, and service-specific data stores.
+
+**[ChatApplication](https://github.com/saadpy111/ChatApplication)**
+
+A real-time chat application built with ASP.NET Core and Angular, exploring SignalR-based communication, authentication, and conversation workflows.
+
+**[InventoryService](https://github.com/saadpy111/InventoryService)**
+
+A backend inventory management project focused on products, warehouses, stock quantities, stock movements, adjustments, and related inventory operations.
+
+### Collaborative Project
+
+**[Learnova](https://github.com/saadpy111/Learnova)**
+
+An e-learning platform developed as part of a collaborative training/graduation project. It includes course and lesson workflows, quizzes, role-based functionality, and a simulated purchasing flow.
+
+## Technologies
+
+**Backend Development**
+
+C# · .NET 9 · ASP.NET Core · REST APIs · Entity Framework Core · SQL Server · Modular Monolith · Microservices
+
+**AI & Data**
+
+Python · FastAPI · RAG · Embeddings · Qdrant · MongoDB · Document Processing
+
+**Infrastructure & Delivery**
+
+Docker · Docker Compose · GitHub Actions · CI/CD · Prometheus · Grafana · Nginx · Azure (hands-on practice)
+
+## Currently Exploring
+
+- Building reliable, maintainable backend systems.
+- RAG pipelines, vector retrieval, and evaluation.
+- Containerized deployments and observability.
+- Cloud infrastructure and automation.
+
+## Contact
+
+- **Email:** [saadahmadpy@gmail.com](mailto:saadahmadpy@gmail.com)
+- **Resume:** [View my CV](https://drive.google.com/file/d/1e6c4YQ7NETplJjs50qSpA7ljXYMRJce7/view?usp=drive_link)
+
+---
+
+*Thanks for visiting my profile. Feel free to explore the repositories and their documentation.*
