@@ -1,73 +1,148 @@
-# Hi, I'm Saad Ahmed
+# Saad Ahmed
 
-### Backend .NET Developer | AI & RAG Engineering
+### Full Stack Software Engineer | Building End-to-End Software & AI-Powered Applications
 
-I build backend applications with **C# and ASP.NET Core**, and I am expanding my work into **AI engineering**, especially Retrieval-Augmented Generation (RAG) systems built with Python. I enjoy designing maintainable APIs, exploring modular and distributed architectures, and learning how to deploy and observe applications.
+I build software across the full application lifecycle — from user-facing experiences and backend services to data, integrations, and deployment.
 
-My portfolio reflects practical project work and continuous hands-on learning—not claims of expert-level proficiency.
+My focus is on **solving problems and delivering complete, maintainable software**, not limiting my engineering identity to a single language or framework. I enjoy working across application architecture, backend engineering, frontend development, real-time and distributed systems, and applied AI.
 
-- **Backend:** ASP.NET Core, REST APIs, Entity Framework Core, SQL Server, modular monoliths, and microservices.
-- **AI & RAG:** Python, FastAPI, document processing, embeddings, Qdrant, MongoDB, and retrieval workflows.
-- **Infrastructure:** Docker, Docker Compose, GitHub Actions, CI/CD, monitoring, and hands-on Azure practice.
+I value clear design, practical trade-offs, readable code, and continuous learning.
 
-## Featured Projects
+## Engineering Capabilities
 
-### AI Engineering
+| Area | What I work on |
+|---|---|
+| **Full Stack Development** | Building end-to-end web applications, connecting frontend experiences to backend services, implementing user workflows, and integrating data-driven features. |
+| **Backend Engineering** | Designing REST APIs, implementing business logic, authentication and authorization, data access, validation, and maintainable service boundaries. |
+| **Frontend Engineering** | Developing responsive application interfaces, integrating APIs, managing client-side state, and building interactive real-time experiences. |
+| **Software Architecture** | Applying modular monolith, microservices, and layered approaches; separating responsibilities; designing module boundaries and service contracts. |
+| **Integration & Distributed Systems** | Implementing real-time communication, synchronous service-to-service calls, asynchronous messaging, and integration events. |
+| **AI Engineering** | Building document ingestion and retrieval workflows, embedding-based search, and context-grounded question answering with RAG. |
+| **Data Engineering & Persistence** | Working with relational, document, cache, and vector data stores; modeling application data and implementing persistence layers. |
+| **Delivery & Operations** | Containerizing applications, composing local environments, working with CI/CD, and adding monitoring and observability. |
 
-**[Mini-RAG](https://github.com/labpy11/RAG_App)** · *Organization project — labpy11*
+## Technical Toolkit
 
-A project-scoped Retrieval-Augmented Generation backend built with FastAPI. It processes documents, stores application data in MongoDB, indexes embeddings in Qdrant, and retrieves project-scoped context for Arabic and English question answering. The repository also includes a Docker Compose deployment with Nginx, Prometheus, Grafana, and Alertmanager.
+These are tools and technologies I have applied in projects or hands-on practice. They describe the range of my work, not a claim of expert-level proficiency in every tool.
 
-### Backend Engineering
+| Category | Technologies | Project evidence |
+|---|---|---|
+| **Languages** | C#, Python, TypeScript, JavaScript, SQL | ERPSystem, Ecommerce, ChatApplication, Mini-RAG, Learnova |
+| **Backend & APIs** | ASP.NET Core, ASP.NET Core MVC, FastAPI, REST APIs, Entity Framework Core, ASP.NET Core Identity | ERPSystem, Ecommerce, ChatApplication, Mini-RAG, Learnova |
+| **Frontend** | Angular, RxJS, TypeScript, Razor Views, HTML, CSS | ChatApplication, Learnova |
+| **Architecture & Application Design** | Modular Monolith, Microservices, Layered Architecture, Dependency Injection, Repository, Unit of Work, MediatR | ERPSystem, Ecommerce, Learnova |
+| **Communication & Integration** | SignalR, gRPC, RabbitMQ, MassTransit, Integration Events | ChatApplication, Ecommerce |
+| **Databases & Storage** | SQL Server, PostgreSQL, MongoDB, Redis, Qdrant | ERPSystem, Ecommerce, ChatApplication, Mini-RAG |
+| **AI & Retrieval** | Retrieval-Augmented Generation, Document Processing, Chunking, Embeddings, Vector Search, Prompt Templates | Mini-RAG |
+| **Testing & Quality** | pytest, Unit Testing, Integration Testing, xUnit | Mini-RAG, ChatApplication |
+| **DevOps & Observability** | Docker, Docker Compose, GitHub Actions, CI/CD, Nginx, Prometheus, Grafana | Mini-RAG, Ecommerce |
+| **Cloud** | Microsoft Azure — hands-on learning and deployment practice | Personal learning projects |
 
-**[ERPSystem](https://github.com/saadpy111/ERPSystem)**
+## Selected Projects
 
-A modular monolith ERP backend built with ASP.NET Core 9. The solution composes business modules for accounting, HR, identity and tenant management, inventory, procurement, reporting, subscriptions, and website/storefront capabilities into a single API host.
+The projects below show different parts of my engineering work: full-stack application development, backend architecture, distributed communication, and AI-powered systems.
 
-**[Ecommerce](https://github.com/saadpy111/Ecommerce)**
+### [Mini-RAG](https://github.com/labpy11/RAG_App)
+**AI Engineering · Organization-owned project — labpy11**
 
-An ASP.NET Core 9 microservices learning project with Basket, Catalog, Discount, and Order services. It explores synchronous gRPC communication, asynchronous integration events with MassTransit and RabbitMQ, and service-specific data stores.
+A project-scoped Retrieval-Augmented Generation backend. It ingests documents, extracts and chunks their content, stores application metadata in MongoDB, and indexes embeddings in Qdrant. Questions are answered using retrieved context from the selected project, with English and Arabic prompt handling.
 
-**[ChatApplication](https://github.com/saadpy111/ChatApplication)**
+**What this demonstrates**
+- Designing a document ingestion and RAG pipeline.
+- Building API and business logic with FastAPI and Python.
+- Working with embedding providers, vector search, and project-scoped retrieval.
+- Separating persistence, provider, and application responsibilities.
+- Adding unit/integration tests and a containerized observability stack.
 
-A real-time chat application built with ASP.NET Core and Angular, exploring SignalR-based communication, authentication, and conversation workflows.
+**Technologies:** Python · FastAPI · MongoDB · Qdrant · Embeddings · Docker Compose · Prometheus · Grafana · pytest
 
-**[InventoryService](https://github.com/saadpy111/InventoryService)**
+[Explore the organization repository](https://github.com/labpy11/RAG_App)
 
-A backend inventory management project focused on products, warehouses, stock quantities, stock movements, adjustments, and related inventory operations.
+### [ERPSystem](https://github.com/saadpy111/ERPSystem)
+**Full Stack / Backend Engineering · Modular Monolith**
 
-### Collaborative Project
+An ERP backend organized as a modular monolith. A single ASP.NET Core API host composes business modules for Accounting, HR, Identity and Tenant Management, Inventory, Procurement, Reporting, Subscriptions, and Website/Storefront capabilities.
 
-**[Learnova](https://github.com/saadpy111/Learnova)**
+**What this demonstrates**
+- Structuring a large business application around module boundaries.
+- Composing independently organized module projects into one API host.
+- Implementing REST endpoints, persistence, authentication, and authorization.
+- Working with tenant-aware data access and shared application infrastructure.
+- Balancing modularity with the operational simplicity of a single deployable application.
 
-An e-learning platform developed as part of a collaborative training/graduation project. It includes course and lesson workflows, quizzes, role-based functionality, and a simulated purchasing flow.
+**Technologies:** C# · ASP.NET Core 9 · Entity Framework Core · SQL Server · JWT · ASP.NET Core Identity
 
-## Technologies
+[Explore the repository](https://github.com/saadpy111/ERPSystem)
 
-**Backend Development**
+### [Ecommerce](https://github.com/saadpy111/Ecommerce)
+**Backend Engineering · Microservices**
 
-C# · .NET 9 · ASP.NET Core · REST APIs · Entity Framework Core · SQL Server · Modular Monolith · Microservices
+A microservices learning project made up of Basket, Catalog, Discount, and Order services. It explores how separate services coordinate through synchronous calls and asynchronous integration messaging.
 
-**AI & Data**
+**What this demonstrates**
+- Defining service responsibilities and application boundaries.
+- Using gRPC for synchronous communication between Basket and Discount.
+- Publishing checkout integration events through RabbitMQ and MassTransit.
+- Using different persistence technologies according to service needs.
+- Orchestrating services and infrastructure for local development with Docker Compose.
 
-Python · FastAPI · RAG · Embeddings · Qdrant · MongoDB · Document Processing
+**Technologies:** C# · ASP.NET Core 9 · gRPC · RabbitMQ · MassTransit · Redis · MongoDB · PostgreSQL · SQL Server · Docker Compose
 
-**Infrastructure & Delivery**
+[Explore the repository](https://github.com/saadpy111/Ecommerce)
 
-Docker · Docker Compose · GitHub Actions · CI/CD · Prometheus · Grafana · Nginx · Azure (hands-on practice)
+### [ChatApplication](https://github.com/saadpy111/ChatApplication)
+**Full Stack Development · Real-Time Web Application**
 
-## Currently Exploring
+A one-to-one chat application with an ASP.NET Core backend and an Angular client. It combines authenticated APIs with SignalR to deliver real-time messaging and conversation updates.
 
-- Building reliable, maintainable backend systems.
-- RAG pipelines, vector retrieval, and evaluation.
-- Containerized deployments and observability.
-- Cloud infrastructure and automation.
+**What this demonstrates**
+- Building and integrating a backend API and frontend application.
+- Implementing real-time messaging with SignalR.
+- Supporting presence, typing indicators, delivery/read receipts, search, edits, and reactions.
+- Implementing authentication with Identity and JWT.
+- Working with SQL Server persistence and backend unit tests.
+
+**Technologies:** ASP.NET Core 9 · Angular · TypeScript · SignalR · SQL Server · Entity Framework Core · JWT · xUnit
+
+[Repository](https://github.com/saadpy111/ChatApplication) · [Live demo](https://chatapi11.runasp.net/)
+
+### [Learnova](https://github.com/saadpy111/Learnova)
+**Collaborative Training Project · E-Learning Application**
+
+An e-learning platform developed as part of a collaborative training/graduation project. It includes course and lesson workflows, quizzes, student progress, role-based access, and a simulated purchasing flow.
+
+**What this demonstrates**
+- Developing MVC application workflows.
+- Structuring a three-tier application across presentation, business logic, and data access.
+- Working with relational data, Entity Framework Core, and SQL Server.
+- Implementing role-based functionality for students, instructors, and administrators.
+- Collaborating on a larger application as part of a training project.
+
+**Technologies:** ASP.NET Core MVC · C# · Entity Framework Core · SQL Server · Razor Views · JavaScript · CSS
+
+[Explore the collaborative project](https://github.com/saadpy111/Learnova)
+
+## How I Approach Software Engineering
+
+- **Start with the problem:** understand users, requirements, constraints, and expected behavior before choosing tools.
+- **Choose architecture deliberately:** use the simplest structure that supports the system's current needs and expected evolution.
+- **Build complete workflows:** consider frontend behavior, API contracts, persistence, validation, and operational concerns together.
+- **Keep learning:** explore new tools and approaches when they solve a real engineering problem.
+
+## Current Focus
+
+- Expanding full-stack engineering skills across frontend, backend, and application design.
+- Building reliable APIs and maintainable distributed systems.
+- Improving RAG pipelines, retrieval quality, and evaluation.
+- Strengthening cloud, automation, deployment, and observability skills.
 
 ## Contact
 
 - **Email:** [saadahmadpy@gmail.com](mailto:saadahmadpy@gmail.com)
-- **Resume:** [View my CV](https://drive.google.com/file/d/1e6c4YQ7NETplJjs50qSpA7ljXYMRJce7/view?usp=drive_link)
+- **CV:** [View my resume](https://drive.google.com/file/d/1e6c4YQ7NETplJjs50qSpA7ljXYMRJce7/view?usp=drive_link)
 
 ---
 
-*Thanks for visiting my profile. Feel free to explore the repositories and their documentation.*
+<p align="center">
+  <i>Explore the repositories to see the implementation details, engineering decisions, and different areas of software development behind each project.</i>
+</p>
