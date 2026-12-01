@@ -1,148 +1,215 @@
+<div align="center">
+
 # Saad Ahmed
 
 ### Full Stack Software Engineer | Building End-to-End Software & AI-Powered Applications
 
-I build software across the full application lifecycle — from user-facing experiences and backend services to data, integrations, and deployment.
+**I turn problems into working software — from user experiences and application logic to APIs, data, integrations, and deployment.**
 
-My focus is on **solving problems and delivering complete, maintainable software**, not limiting my engineering identity to a single language or framework. I enjoy working across application architecture, backend engineering, frontend development, real-time and distributed systems, and applied AI.
+I enjoy engineering complete solutions: understanding the problem, shaping clear application boundaries, choosing practical architecture, and connecting the pieces into reliable workflows. My project work spans full-stack applications, modular systems, microservices, real-time communication, and applied AI.
 
-I value clear design, practical trade-offs, readable code, and continuous learning.
+[Repositories](https://github.com/saadpy111?tab=repositories) · [Email](mailto:saadahmadpy@gmail.com) · [CV](https://drive.google.com/file/d/1e6c4YQ7NETplJjs50qSpA7ljXYMRJce7/view?usp=drive_link)
 
-## Engineering Capabilities
+</div>
 
-| Area | What I work on |
-|---|---|
-| **Full Stack Development** | Building end-to-end web applications, connecting frontend experiences to backend services, implementing user workflows, and integrating data-driven features. |
-| **Backend Engineering** | Designing REST APIs, implementing business logic, authentication and authorization, data access, validation, and maintainable service boundaries. |
-| **Frontend Engineering** | Developing responsive application interfaces, integrating APIs, managing client-side state, and building interactive real-time experiences. |
-| **Software Architecture** | Applying modular monolith, microservices, and layered approaches; separating responsibilities; designing module boundaries and service contracts. |
-| **Integration & Distributed Systems** | Implementing real-time communication, synchronous service-to-service calls, asynchronous messaging, and integration events. |
-| **AI Engineering** | Building document ingestion and retrieval workflows, embedding-based search, and context-grounded question answering with RAG. |
-| **Data Engineering & Persistence** | Working with relational, document, cache, and vector data stores; modeling application data and implementing persistence layers. |
-| **Delivery & Operations** | Containerizing applications, composing local environments, working with CI/CD, and adding monitoring and observability. |
+---
 
-## Technical Toolkit
+## What I Build
 
-These are tools and technologies I have applied in projects or hands-on practice. They describe the range of my work, not a claim of expert-level proficiency in every tool.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Category | Technologies | Project evidence |
-|---|---|---|
-| **Languages** | C#, Python, TypeScript, JavaScript, SQL | ERPSystem, Ecommerce, ChatApplication, Mini-RAG, Learnova |
-| **Backend & APIs** | ASP.NET Core, ASP.NET Core MVC, FastAPI, REST APIs, Entity Framework Core, ASP.NET Core Identity | ERPSystem, Ecommerce, ChatApplication, Mini-RAG, Learnova |
-| **Frontend** | Angular, RxJS, TypeScript, Razor Views, HTML, CSS | ChatApplication, Learnova |
-| **Architecture & Application Design** | Modular Monolith, Microservices, Layered Architecture, Dependency Injection, Repository, Unit of Work, MediatR | ERPSystem, Ecommerce, Learnova |
-| **Communication & Integration** | SignalR, gRPC, RabbitMQ, MassTransit, Integration Events | ChatApplication, Ecommerce |
-| **Databases & Storage** | SQL Server, PostgreSQL, MongoDB, Redis, Qdrant | ERPSystem, Ecommerce, ChatApplication, Mini-RAG |
-| **AI & Retrieval** | Retrieval-Augmented Generation, Document Processing, Chunking, Embeddings, Vector Search, Prompt Templates | Mini-RAG |
-| **Testing & Quality** | pytest, Unit Testing, Integration Testing, xUnit | Mini-RAG, ChatApplication |
-| **DevOps & Observability** | Docker, Docker Compose, GitHub Actions, CI/CD, Nginx, Prometheus, Grafana | Mini-RAG, Ecommerce |
-| **Cloud** | Microsoft Azure — hands-on learning and deployment practice | Personal learning projects |
+### Full-Stack Applications
+End-to-end web applications that connect intuitive user workflows with backend services, APIs, and persistent data.
+
+### Backend & Application Design
+Maintainable APIs, business logic, authentication, authorization, validation, and clear responsibilities between application components.
+
+### Software Architecture
+Modular monoliths, microservices, and layered applications — choosing boundaries and patterns to fit the problem rather than forcing one architecture everywhere.
+
+</td>
+<td width="50%" valign="top">
+
+### Distributed & Real-Time Systems
+Service-to-service communication, asynchronous integration, messaging workflows, and real-time application experiences.
+
+### AI-Enabled Applications
+Document ingestion, chunking, embeddings, vector retrieval, and context-grounded question answering with RAG.
+
+### Data, Delivery & Operations
+Relational, document, cache, and vector persistence; containerized environments; automated delivery; and application observability.
+
+</td>
+</tr>
+</table>
+
+## Engineering Toolkit
+
+I choose technologies according to the problem and the needs of the system. The tools below reflect project implementation and hands-on practice — not a claim of expert-level proficiency in every technology.
+
+### Backend & Application Development
+
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="38" height="38" alt="C#" title="C#"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" width="38" height="38" alt=".NET" title=".NET / ASP.NET Core"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/entityframeworkcore/entityframeworkcore-original.svg" width="38" height="38" alt="Entity Framework Core" title="Entity Framework Core"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="38" height="38" alt="Python" title="Python"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="38" height="38" alt="FastAPI" title="FastAPI"/>
+</p>
+
+REST APIs · ASP.NET Core Identity · JWT · Dependency Injection · MediatR
+
+### Architecture & Distributed Systems
+
+Modular Monolith · Microservices · Layered Architecture · Repository · Unit of Work
+
+SignalR · gRPC · RabbitMQ · MassTransit · Integration Events
+
+### Frontend
+
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" width="38" height="38" alt="Angular" title="Angular"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="38" height="38" alt="TypeScript" title="TypeScript"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="38" height="38" alt="JavaScript" title="JavaScript"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="38" height="38" alt="HTML5" title="HTML5"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="38" height="38" alt="CSS3" title="CSS3"/>
+</p>
+
+RxJS · Razor Views · API Integration · Responsive Interfaces
+
+### Data & Applied AI
+
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="38" height="38" alt="SQL Server" title="SQL Server"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="38" height="38" alt="PostgreSQL" title="PostgreSQL"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="38" height="38" alt="MongoDB" title="MongoDB"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="38" height="38" alt="Redis" title="Redis"/>
+</p>
+
+Qdrant · Embeddings · Vector Search · Document Processing · RAG
+
+### DevOps, Cloud & Automation
+
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="38" height="38" alt="Docker" title="Docker"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="38" height="38" alt="GitHub Actions" title="GitHub Actions"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" width="38" height="38" alt="Microsoft Azure" title="Microsoft Azure"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" width="38" height="38" alt="Terraform" title="Terraform"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ansible/ansible-original.svg" width="38" height="38" alt="Ansible" title="Ansible"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg" width="38" height="38" alt="Prometheus" title="Prometheus"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" width="38" height="38" alt="Grafana" title="Grafana"/>
+</p>
+
+Docker Compose · CI/CD · Nginx · Monitoring · Observability
+
+*Cloud and Infrastructure as Code:* hands-on learning and practical work with **Azure, Terraform, and Ansible**, including VM setup and automation. These are developing skills, not claims of extensive production experience.
+
+---
 
 ## Selected Projects
 
-The projects below show different parts of my engineering work: full-stack application development, backend architecture, distributed communication, and AI-powered systems.
+A selection of projects that demonstrates how I approach different engineering problems — from structuring business applications to connecting distributed services and building AI-powered workflows.
 
-### [Mini-RAG](https://github.com/labpy11/RAG_App)
-**AI Engineering · Organization-owned project — labpy11**
+### Mini-RAG
+**Applied AI · Retrieval Systems · Organization-owned project — labpy11**
 
-A project-scoped Retrieval-Augmented Generation backend. It ingests documents, extracts and chunks their content, stores application metadata in MongoDB, and indexes embeddings in Qdrant. Questions are answered using retrieved context from the selected project, with English and Arabic prompt handling.
+A project-scoped RAG backend that turns uploaded documents into searchable knowledge. It processes and chunks files, stores project and asset metadata, indexes embeddings, and answers questions using retrieved context scoped to the selected project.
 
-**What this demonstrates**
-- Designing a document ingestion and RAG pipeline.
-- Building API and business logic with FastAPI and Python.
-- Working with embedding providers, vector search, and project-scoped retrieval.
-- Separating persistence, provider, and application responsibilities.
-- Adding unit/integration tests and a containerized observability stack.
+- Built the ingestion and retrieval flow around **FastAPI**, **MongoDB**, and **Qdrant**.
+- Separated document processing, persistence, embedding, and model-provider responsibilities.
+- Added Arabic/English question handling, unit and integration tests, and project-aware retrieval.
+- Packaged the service with Docker Compose and an observability stack using Prometheus, Grafana, and Alertmanager.
 
-**Technologies:** Python · FastAPI · MongoDB · Qdrant · Embeddings · Docker Compose · Prometheus · Grafana · pytest
+<sub>Python · FastAPI · MongoDB · Qdrant · Embeddings · Docker · pytest · Prometheus · Grafana</sub>
 
-[Explore the organization repository](https://github.com/labpy11/RAG_App)
+[**View organization repository →**](https://github.com/labpy11/RAG_App)
 
-### [ERPSystem](https://github.com/saadpy111/ERPSystem)
-**Full Stack / Backend Engineering · Modular Monolith**
+---
 
-An ERP backend organized as a modular monolith. A single ASP.NET Core API host composes business modules for Accounting, HR, Identity and Tenant Management, Inventory, Procurement, Reporting, Subscriptions, and Website/Storefront capabilities.
+### ERPSystem
+**Enterprise Application · Modular Monolith**
 
-**What this demonstrates**
-- Structuring a large business application around module boundaries.
-- Composing independently organized module projects into one API host.
-- Implementing REST endpoints, persistence, authentication, and authorization.
-- Working with tenant-aware data access and shared application infrastructure.
-- Balancing modularity with the operational simplicity of a single deployable application.
+An ERP backend organized around business capabilities, composed through a single ASP.NET Core API host. The solution contains module implementations for Accounting, HR, Identity and Tenant Management, Inventory, Procurement, Reporting, Subscriptions, and Website/Storefront management.
 
-**Technologies:** C# · ASP.NET Core 9 · Entity Framework Core · SQL Server · JWT · ASP.NET Core Identity
+- Structured module boundaries with separate API, Application, Domain, Persistence, and Infrastructure projects where applicable.
+- Implemented tenant-aware behavior, authentication, JWT, and permission-based authorization.
+- Used module-specific persistence and dependency-injection registration to compose the application.
+- Explored how to keep a broad business system modular without splitting it into independently deployed services.
 
-[Explore the repository](https://github.com/saadpy111/ERPSystem)
+<sub>C# · ASP.NET Core 9 · Entity Framework Core · SQL Server · Modular Monolith</sub>
 
-### [Ecommerce](https://github.com/saadpy111/Ecommerce)
-**Backend Engineering · Microservices**
+[**View repository →**](https://github.com/saadpy111/ERPSystem)
 
-A microservices learning project made up of Basket, Catalog, Discount, and Order services. It explores how separate services coordinate through synchronous calls and asynchronous integration messaging.
+---
 
-**What this demonstrates**
-- Defining service responsibilities and application boundaries.
-- Using gRPC for synchronous communication between Basket and Discount.
-- Publishing checkout integration events through RabbitMQ and MassTransit.
-- Using different persistence technologies according to service needs.
-- Orchestrating services and infrastructure for local development with Docker Compose.
+### Ecommerce
+**Distributed Application · Microservices**
 
-**Technologies:** C# · ASP.NET Core 9 · gRPC · RabbitMQ · MassTransit · Redis · MongoDB · PostgreSQL · SQL Server · Docker Compose
+An e-commerce backend composed of Basket, Catalog, Discount, and Order services. The project explores how independent service responsibilities coordinate through synchronous communication and asynchronous integration events.
 
-[Explore the repository](https://github.com/saadpy111/Ecommerce)
+- Used **gRPC** for synchronous discount lookup from Basket.
+- Implemented checkout event publishing through **RabbitMQ** and **MassTransit**, consumed by Order.
+- Applied service-specific persistence with Redis, MongoDB, PostgreSQL, and SQL Server.
+- Defined Dockerfiles and Docker Compose infrastructure for local multi-service development.
 
-### [ChatApplication](https://github.com/saadpy111/ChatApplication)
-**Full Stack Development · Real-Time Web Application**
+<sub>ASP.NET Core 9 · gRPC · RabbitMQ · MassTransit · Redis · MongoDB · PostgreSQL · SQL Server · Docker Compose</sub>
 
-A one-to-one chat application with an ASP.NET Core backend and an Angular client. It combines authenticated APIs with SignalR to deliver real-time messaging and conversation updates.
+[**View repository →**](https://github.com/saadpy111/Ecommerce)
 
-**What this demonstrates**
-- Building and integrating a backend API and frontend application.
-- Implementing real-time messaging with SignalR.
-- Supporting presence, typing indicators, delivery/read receipts, search, edits, and reactions.
-- Implementing authentication with Identity and JWT.
-- Working with SQL Server persistence and backend unit tests.
+---
 
-**Technologies:** ASP.NET Core 9 · Angular · TypeScript · SignalR · SQL Server · Entity Framework Core · JWT · xUnit
+### ChatApplication
+**Full-Stack Application · Real-Time Communication**
 
-[Repository](https://github.com/saadpy111/ChatApplication) · [Live demo](https://chatapi11.runasp.net/)
+A one-to-one chat application with an ASP.NET Core API and Angular client, combining authenticated HTTP workflows with SignalR-based real-time messaging.
 
-### [Learnova](https://github.com/saadpy111/Learnova)
-**Collaborative Training Project · E-Learning Application**
+- Connected frontend and backend workflows for accounts, users, conversations, and message history.
+- Implemented real-time messages, typing notifications, presence, delivery/read receipts, search, editing, and reactions.
+- Used Identity and JWT for authentication, SQL Server for persistence, and xUnit for backend tests.
 
-An e-learning platform developed as part of a collaborative training/graduation project. It includes course and lesson workflows, quizzes, student progress, role-based access, and a simulated purchasing flow.
+<sub>ASP.NET Core 9 · Angular · TypeScript · SignalR · SQL Server · Entity Framework Core · xUnit</sub>
 
-**What this demonstrates**
-- Developing MVC application workflows.
-- Structuring a three-tier application across presentation, business logic, and data access.
-- Working with relational data, Entity Framework Core, and SQL Server.
-- Implementing role-based functionality for students, instructors, and administrators.
-- Collaborating on a larger application as part of a training project.
+[**Repository →**](https://github.com/saadpy111/ChatApplication) · [**Live demo →**](https://chatapi11.runasp.net/)
 
-**Technologies:** ASP.NET Core MVC · C# · Entity Framework Core · SQL Server · Razor Views · JavaScript · CSS
+---
 
-[Explore the collaborative project](https://github.com/saadpy111/Learnova)
+### Learnova
+**E-Learning Application · Collaborative Training/Graduation Project**
 
-## How I Approach Software Engineering
+A collaborative e-learning platform covering course creation and enrollment, lessons, quizzes, student progress, role-based workflows, and a simulated checkout process.
 
-- **Start with the problem:** understand users, requirements, constraints, and expected behavior before choosing tools.
-- **Choose architecture deliberately:** use the simplest structure that supports the system's current needs and expected evolution.
-- **Build complete workflows:** consider frontend behavior, API contracts, persistence, validation, and operational concerns together.
-- **Keep learning:** explore new tools and approaches when they solve a real engineering problem.
+- Developed within a team-based training/graduation project — **not a solo project**.
+- The application uses a three-tier structure across presentation, business logic, and data access.
+- Includes student, instructor, and administrator workflows, with Entity Framework Core and SQL Server persistence.
+
+<sub>ASP.NET Core MVC · C# · Entity Framework Core · SQL Server · Razor Views · JavaScript</sub>
+
+[**View collaborative project →**](https://github.com/saadpy111/Learnova)
+
+---
+
+## How I Approach Engineering
+
+- **Understand the problem first.** Clarify requirements, users, constraints, and expected outcomes before choosing tools.
+- **Choose architecture deliberately.** Match the design to the problem; avoid complexity that does not create value.
+- **Design clear boundaries.** Keep responsibilities understandable and make integrations explicit.
+- **Build complete workflows.** Consider user experience, APIs, persistence, failure paths, and operations together.
+- **Make practical trade-offs.** Balance maintainability, reliability, delivery time, and the needs of the system.
+- **Keep improving.** Learn from implementation, feedback, and new engineering challenges.
 
 ## Current Focus
 
-- Expanding full-stack engineering skills across frontend, backend, and application design.
-- Building reliable APIs and maintainable distributed systems.
-- Improving RAG pipelines, retrieval quality, and evaluation.
-- Strengthening cloud, automation, deployment, and observability skills.
+Deepening my work in reliable application architecture, distributed workflows, retrieval quality and evaluation for RAG systems, and the practical side of cloud infrastructure, Infrastructure as Code, automation, and observability.
 
 ## Contact
 
 - **Email:** [saadahmadpy@gmail.com](mailto:saadahmadpy@gmail.com)
 - **CV:** [View my resume](https://drive.google.com/file/d/1e6c4YQ7NETplJjs50qSpA7ljXYMRJce7/view?usp=drive_link)
 
----
+<div align="center">
 
-<p align="center">
-  <i>Explore the repositories to see the implementation details, engineering decisions, and different areas of software development behind each project.</i>
-</p>
+*Thanks for visiting — feel free to explore the repositories and the engineering decisions behind them.*
+
+</div>
